@@ -1,0 +1,14 @@
+.elib-editor{padding:7px 0}.elib-tab-nav{display:flex;flex-wrap:wrap;gap:5px;border-bottom:1px solid #cbd5e1;margin:15px 0 20px}.elib-tab-nav button{border:1px solid #cbd5e1;background:#f8fafc;padding:9px 15px;border-radius:6px 6px 0 0;cursor:pointer}.elib-tab-nav button[aria-selected=true]{background:white;border-bottom-color:white;font-weight:700;color:#17659f}.elib-tab-panel{display:none;padding:3px 0 12px}.elib-tab-panel.is-active{display:block}.elib-field{margin:15px 0}.elib-field label{font-weight:600}.elib-field input[type=text]{max-width:690px;margin-top:5px}.elib-field small{display:block;color:#64748b;margin-top:4px}.elib-language-field{display:none}.elib-tab-panel.is-translation .elib-language-field{display:block}.elib-remove-tab{color:#b91c1c!important}.elib-editor .wp-editor-wrap{max-width:100%}@media(max-width:782px){.elib-tab-nav button{padding:11px}.elib-field input[type=text]{width:100%}}
+
+.elib-kind-help{margin:8px 0 14px;color:#505f70;font-size:13px}.elib-kind-help summary{display:list-item;cursor:pointer;width:max-content;max-width:100%;color:#385c86}.elib-kind-help p{max-width:700px;line-height:1.75;margin:7px 0;padding:8px 12px;border-inline-start:3px solid #90aad0;background:#f6f8fc}
+
+/* Keep the optional add-tab button beside the article tabs, on desktop and mobile. */
+.elib-tab-navigation{display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px;margin:15px 0 20px;border-bottom:1px solid #cbd5e1}.elib-tab-navigation .elib-tab-nav{display:flex;flex:0 1 auto;min-width:0;margin:0;border-bottom:0}.elib-tab-navigation .elib-tab-add-inline{flex:0 0 auto;margin:0 0 4px;min-height:36px;border-radius:6px;white-space:nowrap}.elib-tab-navigation .elib-tab-nav button{max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Persistent, accessible recovery state above the tabs and beside Publish. */
+.elib-recovery-status{position:sticky;top:42px;z-index:5;display:flex;align-items:center;gap:8px;min-height:22px;margin:10px 0;padding:9px 12px;border:1px solid #dcdcde;border-inline-start:3px solid #64748b;border-radius:4px;background:#f6f7f7;color:#344054;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.elib-recovery-status[data-state=saved],.elib-recovery-publish[data-state=saved]{background:#edf8ef;color:#176b35;border-inline-start-color:#16803c}
+.elib-recovery-status[data-state=pending],.elib-recovery-status[data-state=saving],.elib-recovery-publish[data-state=pending],.elib-recovery-publish[data-state=saving]{background:#fcf8e9;color:#795900;border-inline-start-color:#c49b24}
+.elib-recovery-status[data-state=error],.elib-recovery-publish[data-state=error]{background:#fcf0f1;color:#a12323;border-inline-start-color:#b32d2e}
+.elib-recovery-publish{font-size:12px;line-height:1.6;border-inline-start:3px solid #64748b;overflow-wrap:anywhere}
+@media(max-width:782px){.elib-recovery-status{top:52px;position:static}}

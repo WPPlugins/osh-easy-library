@@ -1,0 +1,2 @@
+/* Visually hide the duplicate SDK account menu without removing its registered WordPress route. Older browsers retain the link. */
+#menu-posts-elib_article .wp-submenu li:has(> a > .fs-submenu-item.account) { display: none; }
